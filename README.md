@@ -1,2 +1,2 @@
 # DefenceGamePractice
-ncai vibe coding
+NCAI Vibe Coding
